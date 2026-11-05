@@ -1,0 +1,1 @@
+8c2e85472d387542b1196899e6cc706fd7eab4d81ae34b6301bdd8e13f020722  OPC-UA-Tag-Explorer-1.1.0-win-x64-Setup.exe

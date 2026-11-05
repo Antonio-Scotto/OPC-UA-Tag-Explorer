@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <PublishTrimmed>false</PublishTrimmed>
+    <Copyright>Copyright © 2026. Tutti i diritti riservati.</Copyright>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <DebugSymbols Condition="'$(Configuration)' == 'Release'">false</DebugSymbols>
+    <Deterministic>true</Deterministic>
+    <PathMap>$(MSBuildProjectDirectory)=/_/src</PathMap>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <Authors>Antonio S</Authors>
+    <Company>Antonio S</Company>
+    <Product>OPC UA Tag Explorer</Product>
+    <Description>Client OPC UA portable con interfaccia WPF e architettura MVVM.</Description>
+    <Version>1.1.0</Version>
+    <DefaultItemExcludes>$(DefaultItemExcludes);artifacts/**;tests/**;release-*/**</DefaultItemExcludes>
+    <PackageIcon>OPC.png</PackageIcon>
+    <ApplicationIcon>OPC.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="OPC.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="OPCFoundation.NetStandard.Opc.Ua.Client" Version="2.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="OPC.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,41 @@
+# Output di compilazione e vecchie distribuzioni locali
+**/bin/
+**/obj/
+/release-*/
+**/artifacts/
+/.tools/
+
+# Impostazioni locali degli editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Simboli, log e file temporanei
+*.pdb
+*.log
+*.tmp
+*.bak
+*.dmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Credenziali, certificati e configurazioni locali
+**/pki/
+*.pfx
+*.p12
+*.pem
+*.key
+*.der
+*.cer
+.env
+.env.*
+!.env.example
+NuGet.Config.user
+
+# Copie locali del pacchetto portabile
+/installer/*.zip
