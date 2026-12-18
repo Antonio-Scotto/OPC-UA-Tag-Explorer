@@ -1,6 +1,8 @@
-param([string]$AssetsPath)
+﻿param([string]$AssetsPath)
 
 $ErrorActionPreference = 'Stop'
+# UTF-8 senza BOM anche in Windows PowerShell 5.1, dove -Encoding utf8 aggiunge il BOM.
+$utf8NoBom = New-Object System.Text.UTF8Encoding $false
 $projectRoot = Split-Path $PSScriptRoot -Parent
 if (-not $AssetsPath) { $AssetsPath = Join-Path $projectRoot 'obj\project.assets.json' }
 $assets = Get-Content -LiteralPath $AssetsPath -Raw | ConvertFrom-Json
@@ -60,11 +62,11 @@ foreach ($entry in $packages.GetEnumerator() | Sort-Object Key) {
         $mitTemplate = $null
         foreach ($packageRoot in $packageRoots) {
             $mitPath = Join-Path (Join-Path $packageRoot $runtimeEntry.Value) 'LICENSE.TXT'
-            if (Test-Path -LiteralPath $mitPath) { $mitTemplate = Get-Content -LiteralPath $mitPath -Raw; break }
+            if (Test-Path -LiteralPath $mitPath) { $mitTemplate = Get-Content -LiteralPath $mitPath -Raw -Encoding UTF8; break }
         }
         if (-not $mitTemplate) { throw 'Testo della licenza MIT del runtime non trovato.' }
         $generatedPath = Join-Path $licenseStaging ($entry.Key.Replace('/', '-') + '-LICENSE.txt')
-        ([string]$manifest.package.metadata.copyright + "`r`n`r`n" + $mitTemplate) | Set-Content -LiteralPath $generatedPath -Encoding utf8
+        [IO.File]::WriteAllText($generatedPath, [string]$manifest.package.metadata.copyright + "`r`n`r`n" + $mitTemplate + "`r`n", $utf8NoBom)
         $licenseFiles += Get-Item -LiteralPath $generatedPath
     }
     if ($licenseFiles.Count -eq 0) { throw "Avviso di licenza mancante: $($entry.Key)" }
@@ -80,7 +82,7 @@ foreach ($entry in $packages.GetEnumerator() | Sort-Object Key) {
     }
     $lines += "| $($entry.Key) | $($links -join ', ') |"
 }
-$lines | Set-Content -LiteralPath (Join-Path $projectRoot 'THIRD-PARTY-NOTICES.md') -Encoding utf8
+[IO.File]::WriteAllText((Join-Path $projectRoot 'THIRD-PARTY-NOTICES.md'), ($lines -join "`r`n") + "`r`n", $utf8NoBom)
 $currentFolders = @($packages.Keys | ForEach-Object { $_.Replace('/', '-') })
 $licenseRootFull = [IO.Path]::GetFullPath($licenseRoot).TrimEnd('\') + '\'
 foreach ($folder in Get-ChildItem -LiteralPath $licenseRoot -Directory) {

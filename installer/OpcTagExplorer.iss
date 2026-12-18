@@ -25,6 +25,7 @@ OutputBaseFilename=OPC-UA-Tag-Explorer-{#AppVersion}-win-x64-Setup
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+SetupIconFile=..\OPC.ico
 UninstallDisplayIcon={app}\OpcTagExplorer.exe
 CloseApplications=yes
 RestartApplications=no

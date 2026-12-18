@@ -36,8 +36,8 @@ La licenza BSD di Polly 8.4.2 è conservata dal [commit originale](https://githu
 | Microsoft.Extensions.Resilience/10.10.0 | [Microsoft.Extensions.Resilience-10.10.0-LICENSE.txt](docs/licenses/Microsoft.Extensions.Resilience-10.10.0/Microsoft.Extensions.Resilience-10.10.0-LICENSE.txt) |
 | Microsoft.Extensions.Telemetry.Abstractions/10.10.0 | [Microsoft.Extensions.Telemetry.Abstractions-10.10.0-LICENSE.txt](docs/licenses/Microsoft.Extensions.Telemetry.Abstractions-10.10.0/Microsoft.Extensions.Telemetry.Abstractions-10.10.0-LICENSE.txt) |
 | Microsoft.Extensions.Telemetry/10.10.0 | [Microsoft.Extensions.Telemetry-10.10.0-LICENSE.txt](docs/licenses/Microsoft.Extensions.Telemetry-10.10.0/Microsoft.Extensions.Telemetry-10.10.0-LICENSE.txt) |
-| Microsoft.NETCore.App.Runtime.win-x64/8.0.33 | [LICENSE.TXT](docs/licenses/Microsoft.NETCore.App.Runtime.win-x64-8.0.33/LICENSE.TXT), [THIRD-PARTY-NOTICES.TXT](docs/licenses/Microsoft.NETCore.App.Runtime.win-x64-8.0.33/THIRD-PARTY-NOTICES.TXT) |
-| Microsoft.WindowsDesktop.App.Runtime.win-x64/8.0.33 | [LICENSE](docs/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-8.0.33/LICENSE), [LICENSE](docs/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-8.0.33/LICENSE) |
+| Microsoft.NETCore.App.Runtime.win-x64/8.0.34 | [LICENSE.TXT](docs/licenses/Microsoft.NETCore.App.Runtime.win-x64-8.0.34/LICENSE.TXT), [THIRD-PARTY-NOTICES.TXT](docs/licenses/Microsoft.NETCore.App.Runtime.win-x64-8.0.34/THIRD-PARTY-NOTICES.TXT) |
+| Microsoft.WindowsDesktop.App.Runtime.win-x64/8.0.34 | [LICENSE](docs/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-8.0.34/LICENSE), [LICENSE](docs/licenses/Microsoft.WindowsDesktop.App.Runtime.win-x64-8.0.34/LICENSE) |
 | OPCFoundation.NetStandard.Opc.Ua.Client/2.0.1 | [LICENSE.txt](docs/licenses/OPCFoundation.NetStandard.Opc.Ua.Client-2.0.1/LICENSE.txt) |
 | OPCFoundation.NetStandard.Opc.Ua.Configuration/2.0.1 | [LICENSE.txt](docs/licenses/OPCFoundation.NetStandard.Opc.Ua.Configuration-2.0.1/LICENSE.txt) |
 | OPCFoundation.NetStandard.Opc.Ua.Core.Schema/2.0.1 | [LICENSE.txt](docs/licenses/OPCFoundation.NetStandard.Opc.Ua.Core.Schema-2.0.1/LICENSE.txt) |
